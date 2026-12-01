@@ -38,12 +38,12 @@
     "zod": "^3.25.0"
   },
   "devDependencies": {
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "react": "^19.3.1",
     "typescript": "^5.7.0"
   },
   "peerDependencies": {
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "react": "^19.3.1"
   }
 }
